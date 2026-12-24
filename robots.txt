@@ -59,4 +59,4 @@ Allow: /
 User-agent: Meta-ExternalFetcher
 Allow: /
 
-Sitemap: https://courageous-fairy-2b47ab.netlify.app/sitemap.xml
+Sitemap: https://lpn-nepal.netlify.app/sitemap.xml
